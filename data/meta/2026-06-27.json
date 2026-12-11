@@ -43,7 +43,8 @@
       "url": "https://doi.org/10.5281/zenodo.20970244",
       "format": "7z",
       "badge": "Kubernetes ready",
-      "size": "41.6 GB"
+      "size": "41 GB",
+      "uncompressed": "192 GB"
     }
   ]
 }
